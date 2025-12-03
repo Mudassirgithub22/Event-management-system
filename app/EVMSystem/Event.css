@@ -1,0 +1,214 @@
+.outer-div{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.inner-cont{
+    display: flex;
+    /* position: absolute; */
+    gap:6px;
+    margin-top: 2%;
+    width: 600px;
+    flex-wrap:wrap;
+    /* border: 1px solid black; */
+}
+.heading-sec{
+    display:  flex;
+    width: 100%;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.event-box{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 250px;
+    height: 150px;
+    background: rgb(197, 239, 239);
+    /* border: 1px solid black; */
+}
+button{
+    cursor: pointer;
+    background-color: lightgray;
+    height: 30px;
+    border-radius: 10px;
+    align-items: center;
+}
+.input-fields-box{
+    display: flex;
+    align-items: center;
+    background-color: lightcyan;
+    gap: 3px;
+    width: 300px;
+    height: 250px;
+    /* border: 1px solid black; */
+}
+input{
+    display: flex;
+    width: 50px;
+    height: 20px;
+    border-radius: 20px;
+}
+.datetime{
+    /* position: absolute; */
+    width: 250px;
+    height: 300px;
+    cursor:  pointer;
+    align-items: center;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7); /* Dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.modal{
+    
+   background: #fff;
+  padding: 20px;
+  width: 100px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: popup 0.3s ease-in-out;
+}
+.modal label {
+    
+  margin: 10px 0 5px;
+  font-weight: 100;
+}
+.modal input {
+  width: 100px;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn{
+  display: flex;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+}
+.close-btn {
+  margin-top: 10px;
+  width: 100px;
+  background: #dc2626;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.event-form{
+    display: flex;
+    background-color: #fff;
+    align-items: center;
+    width: 250px;
+    height: 450px;
+    flex-direction: column;;
+}
+.first-row{
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+.create-btn{
+    display: flex;
+    position: absolute;
+    right: 5%;
+}
+.nav-bar{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 35px;
+    background-color: lightblue;
+}
+.create-event{
+    display: flex;
+    position: absolute;
+    right: 3%;
+}
+.btn-section{
+    display:  flex;
+    gap: 3px;
+    width: 200px;
+    height: 50px;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #000;
+}
+.add-btn{
+  margin-top: 10px;
+  width: 100px;
+  background: lightgray;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.search-bar{
+  display: flex;
+  width: 200px;
+  height: 30px;
+  align-items: center;
+  /* border: 1px solid #000; */
+  margin-left: 5%;
+  
+}
+.search-bar input{
+  display: flex;
+  width: 100%;
+  height: 25px;
+  border-radius: 20px;
+  padding: 5px;
+  align-items: center;
+  border: none;
+}
+.first-heading{
+  display: flex;
+  width: 400px;
+  justify-content: center;
+  height: 30px;
+  align-items: center;
+  /* border: 1px solid #000; */
+}
+.active{
+  background-color: antiquewhite;
+}
+
+
+
